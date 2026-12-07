@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Delivery Units</title>
+<style>body{margin:0;background:#070A13}</style>
+<script>
+  // Teste A/B: sorteia 50/50 na primeira visita e mantém a mesma variante depois.
+  // ?v=a ou ?v=b força uma variante (útil para anúncios e para a apresentação).
+  (function () {
+    var q = new URLSearchParams(location.search).get('v'), v;
+    if (q === 'a' || q === 'b') v = q.toUpperCase();
+    else { try { v = localStorage.getItem('du-variante'); } catch (e) {} }
+    if (v !== 'A' && v !== 'B') v = Math.random() < 0.5 ? 'A' : 'B';
+    location.replace(v.toLowerCase() + '/' + location.hash);
+  })();
+</script></head>
+<body><noscript><a href="a/">Variante A</a> · <a href="b/">Variante B</a></noscript></body></html>
