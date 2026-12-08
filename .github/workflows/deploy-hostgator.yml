@@ -1,0 +1,30 @@
+# Publica a pasta nextage/ na HostGator a cada push na main que altere a LP.
+# Secrets (Settings → Secrets and variables → Actions): FTP_SERVER, FTP_USERNAME, FTP_PASSWORD.
+# Variável opcional FTP_DIR: pasta de destino no servidor, terminando em "/" (padrão public_html/nextage/).
+name: Deploy HostGator
+
+on:
+  push:
+    branches: [main]
+    paths: ['nextage/**']
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-hostgator
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enviar por FTPS
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./nextage/
+          server-dir: ${{ vars.FTP_DIR || 'public_html/nextage/' }}
