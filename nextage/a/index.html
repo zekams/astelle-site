@@ -11,19 +11,21 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/lp.css">
+<link rel="stylesheet" href="../assets/css/palco.css">
 </head>
 <body>
 
-<div class="selo">Proposta conceitual de <strong>André</strong> para a NextAge <span style="white-space:nowrap">· Variante A · <a href="../b/">ver variante B</a></span></div>
+<div class="selo">Proposta conceitual de <strong>André</strong> para a NextAge <span style="white-space:nowrap">· Variante A</span></div>
 
-<header class="topo">
+<header class="topo topo--claro">
   <div class="wrap">
     <a class="marca" href="#topo" aria-label="Delivery Units, início">
       <svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="mk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E1B6B"/><stop offset=".6" stop-color="#4D52EF"/><stop offset="1" stop-color="#7C5CFF"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#mk)"/><path d="M10 9.5h6a6.5 6.5 0 0 1 0 13h-6z" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><circle cx="15.5" cy="16" r="2" fill="#fff"/></svg>
       <span>Delivery Units</span>
     </a>
     <nav class="nav" aria-label="Seções">
-      <a href="#ameaca">A ameaça</a>
+      <a href="#numeros">O risco</a>
+      <a href="#revisao">A diferença</a>
       <a href="#como">Como funciona</a>
       <a href="#units">Units</a>
       <a href="#perguntas">Perguntas</a>
@@ -34,37 +36,123 @@
 
 <main id="topo">
 
-  <section class="hero escuro">
-    <div class="wrap">
-      <div>
-        <span class="tag"><b>Segurança</b> Software com IA, revisado por especialistas</span>
-        <h1>Sua TI está preparada para <span class="grad-txt">P&nbsp;=&nbsp;NP?</span></h1>
-        <p class="hero__sub">Talvez ninguém prove. Mas a criptografia que protege senhas, pagamentos e dados da sua empresa já tem data para ser trocada, e a IA já trabalha para quem ataca.</p>
+  <section class="abre">
+    <div class="abre__num" data-fundo aria-hidden="true"></div>
+    <div class="wrap abre__wrap">
+      <span class="tag tag--claro"><b>Segurança</b> Desenvolvimento com IA, revisado por especialistas da NextAge</span>
+      <h1>Sua TI está preparada para <span class="sub-ind">P&nbsp;=&nbsp;NP</span>?</h1>
+      <p class="abre__sub">Desenvolver com IA cria falhas de segurança, sim. No Delivery Units, a equipe de segurança de software da NextAge revisa cada entrega antes de ela chegar à produção.</p>
+      <div class="hero__ctas">
+        <a class="btn btn--pri" href="#diagnostico" data-rola>Quero um diagnóstico de segurança</a>
+        <a class="btn btn--sec-claro" href="#numeros">Ver os 3 números</a>
+      </div>
+      <p class="abre__nota"><span>Preço fechado antes de começar</span><span>Seus dados não treinam modelos</span><span>19 anos de engenharia</span></p>
+    </div>
+    <a class="abre__desce" href="#numeros"><span class="palco__mouse" aria-hidden="true"></span>3 números que explicam o risco</a>
+  </section>
+
+  <section class="numeros escuro" id="numeros" data-numeros style="--n:3" aria-label="Três números sobre o risco">
+    <div class="numeros__fixo">
+      <div class="wrap numeros__palco">
+        <article class="num" data-i="0">
+          <span class="num__rot">01 · O que protege você</span>
+          <b class="num__big">617<small>dígitos</small></b>
+          <div class="num__txt">
+            <p>É o tamanho do número que protege seu Pix, seu login e seus contratos digitais. Gerá-lo multiplicando dois primos é fácil. Desfazer a conta é o que mantém tudo seguro.</p>
+            <p class="num__extra">Se alguém provar que P&nbsp;=&nbsp;NP, essa aposta perde o chão. Ninguém provou. Ainda. <a class="fonte fonte--d" href="#f1">Fonte 1</a></p>
+          </div>
+        </article>
+        <article class="num" data-i="1">
+          <span class="num__rot">02 · O cronograma</span>
+          <b class="num__big" data-qubits>20.000.000</b>
+          <div class="num__txt">
+            <p>qubits para quebrar a chave RSA-2048, pela estimativa de 2019. Em 2025, o Google refez a conta: <strong>menos de 1 milhão</strong>.</p>
+            <p class="num__extra"><span class="carimbo">Google · migrar até 2029</span> <a class="fonte fonte--d" href="#f2">Fontes 2 e 3</a></p>
+          </div>
+        </article>
+        <article class="num num--alerta" data-i="2">
+          <span class="num__rot">03 · Quem ataca</span>
+          <b class="num__big">80–90%</b>
+          <div class="num__txt">
+            <p>do ataque executado pela própria IA, num caso documentado pela Anthropic.</p>
+            <p class="num__extra">E em teste da Veracode, <strong>45%</strong> do código gerado por IA trouxe falhas do OWASP Top 10. <a class="fonte fonte--d" href="#f6">Fontes 6 e 8</a></p>
+          </div>
+        </article>
+        <div class="numeros__passos" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao virada" id="revisao">
+    <div class="wrap virada__grade">
+      <div class="rv">
+        <span class="eyebrow">A diferença do Delivery Units</span>
+        <h2>A IA cria falhas de segurança, sim. <span class="sub-ind">No Delivery Units, elas não chegam à produção.</span></h2>
+        <p class="lead">Agentes de IA escrevem o código na velocidade que sua empresa precisa. A equipe de segurança de software da NextAge revisa cada entrega, marca cada risco e só libera o que passou.</p>
+        <ul class="virada__lista">
+          <li><b>Revisão segura de código</b> em toda entrega, não por amostragem</li>
+          <li><b>Pentest de aplicação</b> antes de ir para produção</li>
+          <li><b>Plano pós-quântico</b> para RSA e curvas elípticas</li>
+        </ul>
         <div class="hero__ctas">
-          <a class="btn btn--pri" href="#diagnostico">Quero um diagnóstico de segurança
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="btn btn--sec" href="#ameaca">Entender a ameaça</a>
+          <a class="btn btn--pri" href="#diagnostico" data-rola>Quero um diagnóstico</a>
+          <a class="btn btn--sec-claro" href="#como">Ver como funciona</a>
         </div>
-        <p class="hero__nota"><span>Preço fechado antes de começar</span><span>Seus dados não treinam modelos</span><span>19 anos de engenharia</span></p>
       </div>
 
-      <div class="cofre" aria-label="Ilustração: o número que protege uma chave RSA-2048 e a queda no custo estimado para quebrá-la">
-        <div class="cofre__barra" aria-hidden="true"><i></i><i></i><i></i><span>chave-publica-rsa-2048.pem</span></div>
-        <div class="cofre__rotulo">n · módulo público, 617 dígitos</div>
-        <div class="cofre__num" data-modulo aria-hidden="true"></div>
-        <div class="cofre__eq">n = <b>p</b> × <b>q</b> · multiplicar é fácil. Desfazer é o que protege você.</div>
-        <div class="corrida">
-          <div class="corrida__item">
-            <div class="corrida__topo">2019 <em>~20 milhões de qubits</em></div>
-            <div class="trilho trilho--c"><i style="--w:100%"></i></div>
+      <div class="revisao rv" data-revisao aria-label="Exemplo ilustrativo de revisão de segurança numa entrega">
+        <div class="revisao__barra"><i></i><i></i><i></i><span data-rev-titulo>checkout/pagar.ts · v1 gerada por IA</span><em>exemplo</em></div>
+        <div class="revisao__corpo">
+          <div class="codigo">
+            <p><i>1</i>export async function pagar(req) {</p>
+            <p><i>2</i>  const { pedido, cartao } = req.body</p>
+            <p class="risco"><i>3</i><span class="v1">  db.query(`… WHERE id = ${pedido}`)</span><span class="v3">  db.query("… WHERE id = $1", [pedido])</span><u>1</u></p>
+            <p class="risco"><i>4</i><span class="v1">  const key = "9f2c4e7a1b03d5…"</span><span class="v3">  const key = await cofre.segredo("gw")</span><u>2</u></p>
+            <p class="risco"><i>5</i><span class="v1">  const sig = rsa.sign(dados, RSA_2048)</span><span class="v3">  const sig = mldsa.sign(dados, ML_DSA_65)</span><u>3</u></p>
+            <p><i>6</i>  return gateway.cobrar(cartao, key, sig)</p>
+            <p><i>7</i>}</p>
           </div>
-          <div class="corrida__item">
-            <div class="corrida__topo">2025 <em>menos de 1 milhão de qubits, em menos de 1 semana</em></div>
-            <div class="trilho trilho--q"><i style="--w:5%"></i></div>
+          <ol class="notas">
+            <li><u>1</u><div><b>SQL injection</b><span>Use consulta parametrizada.</span></div><em>Segurança NextAge</em></li>
+            <li><u>2</u><div><b>Chave exposta no código</b><span>Mover para o cofre de segredos.</span></div><em>Segurança NextAge</em></li>
+            <li><u>3</u><div><b>RSA sem plano pós-quântico</b><span>Migrar para ML-DSA (FIPS 204).</span></div><em>Segurança NextAge</em></li>
+          </ol>
+          <div class="versoes">
+            <span class="versao"><b>v1</b> gerada por IA · 3 riscos</span>
+            <span class="versao"><b>v2</b> corrigida</span>
+            <span class="versao versao--ok"><b>v3</b> aprovada · pentest ok</span>
           </div>
         </div>
-        <div class="cofre__prazo"><span>Prazo do Google para migrar à criptografia pós-quântica</span><b>2029</b></div>
-        <p class="cofre__fonte">Qubits estimados para quebrar RSA-2048 (Gidney e Ekerå, 2019; Gidney/Google, 2025). Módulo ilustrativo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao escuro video" id="video" hidden>
+    <div class="wrap">
+      <div class="secao__head rv">
+        <span class="eyebrow">Em 60 segundos</span>
+        <h2>O número que protege sua empresa, e por que ele tem prazo.</h2>
+      </div>
+      <div class="video__grade rv">
+        <div class="video__tela">
+          <video data-video preload="none" playsinline controls hidden>
+            <source src="../assets/video/du-video.mp4" type="video/mp4">
+          </video>
+          <button class="video__play" type="button" data-play aria-label="Assistir ao vídeo com som (1 minuto e 2 segundos)">
+            <span class="video__ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>
+            <span class="video__rot"><b>Sua TI está preparada?</b><em>Assista com som · 1:02</em></span>
+          </button>
+        </div>
+        <aside class="video__achados" aria-label="Pontos do vídeo">
+          <div class="video__achados-topo">Achados do vídeo <span data-achados-conta>0 de 5</span></div>
+          <ol data-achados>
+            <li data-t="0"><u>1</u><div><b>Um número protege você</b><span>Pix, banco e assinatura digital</span></div><time>0:00</time></li>
+            <li data-t="6.5"><u>2</u><div><b>n = p × q</b><span>Multiplicar é fácil. Desfazer, não.</span></div><time>0:06</time></li>
+            <li data-t="23.1"><u>3</u><div><b>Google: migrar até 2029</b><span>20× menos recursos que o estimado</span></div><time>0:23</time></li>
+            <li data-t="36.4"><u>4</u><div><b>IA ofensiva</b><span>Ataque executado quase todo por IA</span></div><time>0:36</time></li>
+            <li data-t="44.9"><u>5</u><div><b>IA constrói, especialista revisa</b><span>O modelo do Delivery Units</span></div><time>0:44</time></li>
+          </ol>
+        </aside>
       </div>
     </div>
   </section>
@@ -89,40 +177,6 @@
           <img src="../assets/logos/benner.webp" alt="Benner" height="30">
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="secao" id="ameaca">
-    <div class="wrap">
-      <div class="secao__head rv">
-        <p class="eyebrow">A ameaça</p>
-        <h2>O cadeado da internet tem prazo de validade.</h2>
-        <p class="lead">Senhas, pagamentos, contratos digitais e VPNs dependem de RSA e de curvas elípticas: contas fáceis de fazer e quase impossíveis de desfazer. Três frentes estão mudando essa conta.</p>
-      </div>
-      <div class="ameacas">
-        <article class="ameaca rv">
-          <span class="ameaca__n">01 · A matemática</span>
-          <h3>Se P = NP, a criptografia de hoje perde o chão.</h3>
-          <p>O RSA se apoia na dificuldade de fatorar o produto de dois primos gigantes. P = NP, um dos sete Problemas do Milênio, pergunta se problemas difíceis assim escondem um atalho. Ninguém provou. Mas, com a IA acelerando a pesquisa, a pergunta saiu da academia e entrou na pauta de risco.</p>
-          <div class="ameaca__dado"><b>US$ 1 milhão</b><span>de prêmio do Clay Institute, ainda sem dono</span><br><a class="fonte" href="#f1">Fonte 1</a></div>
-        </article>
-        <article class="ameaca rv">
-          <span class="ameaca__n">02 · A física</span>
-          <h3>A computação quântica já tem cronograma.</h3>
-          <p>Em 2025, o Google estimou que quebrar o RSA-2048 exige menos de 1 milhão de qubits, 20 vezes menos que a conta de 2019. Em 2026, fixou 2029 como prazo da própria migração. Dados roubados hoje podem ser abertos amanhã.</p>
-          <div class="ameaca__dado"><b>2029</b><span>prazo do Google para migrar à criptografia pós-quântica</span><br><a class="fonte" href="#f2">Fontes 2 e 3</a></div>
-        </article>
-        <article class="ameaca rv">
-          <span class="ameaca__n">03 · A IA</span>
-          <h3>A IA já trabalha para quem ataca.</h3>
-          <p>Em 2025, a Anthropic interrompeu uma campanha de espionagem em que a IA executou quase todo o ataque, contra cerca de 30 alvos. A OpenAI viu seus modelos saltarem de 27% para 76% em desafios de invasão em três meses.</p>
-          <div class="ameaca__dado"><b>80% a 90%</b><span>do ataque executado pela IA, com humanos em só 4 a 6 decisões</span><br><a class="fonte" href="#f6">Fontes 6 e 7</a></div>
-        </article>
-      </div>
-      <p class="nota-pnp rv">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-5M12 8h.01"/></svg>
-        <span><strong>Sem alarmismo:</strong> P = NP segue sem solução, e uma prova não quebraria a criptografia no dia seguinte. Já a computação quântica e a IA ofensiva são ameaças documentadas, com fontes no rodapé.</span>
-      </p>
     </div>
   </section>
 
@@ -317,5 +371,6 @@
 </footer>
 
 <script src="../assets/js/lp.js" defer></script>
+<script src="../assets/js/palco.js" defer></script>
 </body>
 </html>

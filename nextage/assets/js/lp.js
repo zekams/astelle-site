@@ -66,6 +66,27 @@
     });
   }
 
+
+  // Vídeo: som só por clique; painel de achados acompanha o tempo e permite pular
+  const video = document.querySelector('[data-video]');
+  if (video) {
+    const play = document.querySelector('[data-play]');
+    const achados = [...document.querySelectorAll('[data-achados] li')];
+    const conta = document.querySelector('[data-achados-conta]');
+    const abre = (t) => {
+      video.hidden = false; play.hidden = true;
+      if (t != null) video.currentTime = t;
+      video.play().catch(() => {});
+    };
+    play.addEventListener('click', () => abre());
+    achados.forEach((li) => li.addEventListener('click', () => abre(+li.dataset.t)));
+    video.addEventListener('timeupdate', () => {
+      let k = 0;
+      achados.forEach((li, i) => { const on = video.currentTime >= +li.dataset.t; li.classList.toggle('on', on); if (on) k = i + 1; });
+      if (conta) conta.textContent = k + ' de ' + achados.length;
+    });
+  }
+
   // Guarda a variante vista (para o sorteio em /nextage/ manter a mesma)
   try { localStorage.setItem('du-variante', document.documentElement.dataset.variante); } catch (e) {}
 })();
